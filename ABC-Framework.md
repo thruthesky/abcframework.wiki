@@ -1,3 +1,1 @@
-Welcome to the ABC Framework wiki!
-
-You will get all the information about ABC in this wiki.
+ABC framework is a tool that helps you building apps.
