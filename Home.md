@@ -10,6 +10,16 @@ Please let us know if you need anything more.
 
 ## Getting Started
 
+````
+$ npm install -g abcframework
+$ abc new project
+$ cd project
+$ ng serve
+$ cordova platform add browser
+$ cordova run browser
+````
+
+
 
 ## Additional Commands
 
