@@ -96,3 +96,74 @@ ng serve
 cordova platform add browser
 abc run browser
 ````
+
+
+
+## Providing a template
+
+When a developer creates a new project using `abc new ...`, the abc cli will download and extract a git repository into the project.
+
+By default, the git repository is "https://github.com/thruthesky/default".
+
+The git repository must be a complete Angular 2+ project which means it should run by `npm install; ng serve`.
+
+You can make your own template and share it with others using `--template` option.
+
+
+````
+$ abc new project --template=owner/name
+````
+
+In the above, `owner` is your github username and `name` is github project name.
+
+The repository parameter defaults to the master branch, but you can specify a branch or tag as a URL fragment like owner/name#my-branch.
+
+````
+$ abc new project --template=thruthesky/basic
+````
+will install a new project with "https://github.com/thruthesky/basic".
+
+
+
+### Examples of creating your own template
+
+
+#### First, create an Angular project.
+
+````
+$ ng new template-name
+$ cd template-name
+... work ...
+$ ng serve
+````
+
+Tip: you can do `abc new ...` instead of `ng new ...` to get the base code of abc. There are few things to consider to make it work on Device. Abc has what it takes and you can simply edit other parts.
+
+
+
+#### Second, push it to github.
+
+* You may need to create a git repository without README.md
+
+````
+$ git init
+$ git add --all
+$ git remote add origin https://github.com/thruthesky/default
+$ git push -u origin master
+````
+
+As long as you push it to your github repsository, it will be fine.
+
+
+
+
+#### That's it.
+
+You can install your template like below.
+
+````
+$ abc new project --template=your-github-username/template-name
+````
+
+Please share us your template.
+

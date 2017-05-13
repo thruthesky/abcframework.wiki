@@ -36,14 +36,11 @@ $ abc new project-name --skip-npm-install
 
 * `-t, --template` downloads template.
 
-Default template is `abcframework/default-template`.
 
-````
-$ abc new project
-````
-will install a new project with `abcframework/default-template`
 
-You can provide your own template. See [Core Develpers] wiki page.
+See [Core Developers](https://github.com/thruthesky/abcframework/wiki/Core-Developers) page for detail.
+
+Default template is "thruthesky/default-template".
 
 
 
