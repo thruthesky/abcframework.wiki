@@ -24,11 +24,6 @@ $ abc run browser --base-href ./
 $ abc run browser --aot --base-href ./
 ````
 
-* `--dry` does not install npm modules. It is useful when you do installation test.
-
-````
-$ abc new a2 --dry
-````
 
 * `--skip-npm-install` skips npm install
 
@@ -38,6 +33,21 @@ This is especially useful when you are using limited bandwidth internet.
 ````
 $ abc new project-name --skip-npm-install
 ````
+
+* `-t, --template` downloads template.
+
+Default template is `abcframework/default-template`.
+
+````
+$ abc new project
+````
+will install a new project with `abcframework/default-template`
+
+You can provide your own template. See [Core Develpers] wiki page.
+
+
+
+
 
 
 * `copy-node-modules` copies node_modules from `abcframework` work folder.
