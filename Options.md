@@ -40,6 +40,8 @@ After this, you may copy npm node_modules folder from somewhere else.
 
 * `-t, --template` downloads template.
 
+See [Available Templates](https://github.com/thruthesky/abcframework/wiki/Templates).
+
 
 
 See [Core Developers](https://github.com/thruthesky/abcframework/wiki/Core-Developers) page for detail.
