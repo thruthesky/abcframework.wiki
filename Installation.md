@@ -20,7 +20,7 @@ $ npm install -g abcframework --verbose
 For Linux/Mac users may need use `sudo` to install globally.
 
 
-# Update
+## Update
 
 Simply uninstall and install again.
 
@@ -28,3 +28,4 @@ Simply uninstall and install again.
 npm uninstall -g abcframework
 npm update -g abcframework
 ````
+

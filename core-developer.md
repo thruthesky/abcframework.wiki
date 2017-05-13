@@ -34,6 +34,22 @@ You can edit abc.js and index.js under "abcframework/bin/" folder and test it.
 
 
 
+### Test without downloading/installing npm_modules
+
+````
+$ abc new a4 --skip-npm-install
+$ cd a4
+$ abc copy-node-modules
+$ ng serve
+$ cordova platform add browser
+$ cordova platform add android
+$ cordova platform add ios
+$ abc run browser
+$ abc run android
+$ abc run ios
+````
+
+
 ### Debug with VSCode
 
 You can debug with vscode.
