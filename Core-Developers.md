@@ -167,3 +167,50 @@ $ abc new project --template=your-github-username/template-name
 
 Please share us your template.
 
+
+
+### Example of Copying and Editing from default template.
+
+
+First, create a project named `simple` with default template.
+
+````
+$ abc new simple
+````
+
+And then, edit the project as you like.
+
+````
+$ cd simple
+$ ng server
+
+  // ... work ...
+
+````
+
+Then, create a git repository. Let's say you just created a git repository without README.md at "https://github.com/thruthesky/simple".
+
+
+````
+$ git init
+$ git remote add origin https://github.com/thruthesky/simple
+$ git add --all
+$ git commit -a -m "first import"
+$ git push --set-upstream origin master
+````
+
+That's it.
+
+If you are going to use it,
+
+````
+$ abc new new-project-name --template=thruthesky/simple
+$ cd new-project-name
+$ ng serve
+$ cordova platform add browser
+$ abc run browser
+````
+
+
+
+

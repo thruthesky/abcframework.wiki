@@ -34,6 +34,10 @@ This is especially useful when you are using limited bandwidth internet.
 $ abc new project-name --skip-npm-install
 ````
 
+After this, you may copy npm node_modules folder from somewhere else.
+
+
+
 * `-t, --template` downloads template.
 
 
@@ -44,14 +48,6 @@ Default template is "thruthesky/default-template".
 
 
 
-
-
-
-* `copy-node-modules` copies node_modules from `abcframework` work folder.
-You may use it command to copy node_modules folder from `abcframework` work folder to your project that was installed with `--skip-npm-install` option.
-Doing this, npm will not install its dependencies instead, it copies from abc work folder benefitting not consuming internet bandwidth.
-
-This is only available when you are working on abcframework.
 
 
 ## Examples of Usage
