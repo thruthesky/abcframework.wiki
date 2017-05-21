@@ -1,4 +1,38 @@
-# ABC Options
+# ABC CLI and options
+
+## Commands
+
+
+* `new` creates an Angular project with Cordova evnvironment enabled. This will provide base code for handling Debugging, Cordova plugins and more.
+
+
+* `run` runs Angular app into Cordova device.
+
+* `init` initialize Cordova environment in Angular project.
+What it does is to create files and folders that are needed by Cordova.
+If you create Angular project with `abc new`, abc will create all the files and folder that are needed to run Corodva.
+But if you just have an Angular project without creating with `abc new`, you can use `abc init` or `abc reset` and try to run your Angular app into Cordova by `abc run`.
+
+* `reset` resets Corodova environment on an Angular project.
+Use this command when you fail to run `abc run`.
+This recreates files and folders that are needed by Cordova.
+This has merely same functonality of `abc init` except it will overwrite config.xml of cordova while `abc init` don't.
+
+
+
+
+Note: If an Angular project was not created by `abc new`, then you need to provide some code for handling Cordova plugins, debuggings and others. And this may not be an easy work. So, it is recommended to use `abc new` to create a new project.
+
+
+
+
+
+
+
+
+
+## Options
+
 
 
 * `-h, --help` shows help message.
@@ -27,21 +61,31 @@ $ abc run browser --aot --base-href ./
 
 * `--skip-npm-install` skips npm install
 
-This is good for just getting source code without installing npm node modules since `npm install` takes internet bandwidth.
-This is especially useful when you are using limited bandwidth internet.
-
-````
-$ abc new project-name --skip-npm-install
-````
+This gets a template ( Angular project ) without installing npm node modules. Meaning you can save installation time.
 
 After this, you may copy npm node_modules folder from somewhere else.
 
+````
+$ abc new project-name --skip-npm-install
+$ cp -r other-project/node_modules project-name/node_modules
+$ cd project-name
+$ ng serve
+````
+
+
+
+
+* `--force` do something forcely.
+--force option can be used with `abc init`.
+
+````
+$ abc init --force
+````
 
 
 * `-t, --template` downloads template.
 
 See [Available Templates](https://github.com/thruthesky/abcframework/wiki/Templates).
-
 
 
 See [Core Developers](https://github.com/thruthesky/abcframework/wiki/Core-Developers) page for detail.
