@@ -26,6 +26,6 @@ Simply uninstall and install again.
 
 ````
 npm uninstall -g abcframework
-npm update -g abcframework
+npm install -g abcframework
 ````
 

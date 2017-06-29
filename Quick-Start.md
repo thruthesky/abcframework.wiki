@@ -53,3 +53,91 @@ on Angular code, simple connect like below.
 http.get("http://10.0.2.2/...");
 ````
 
+
+
+## Enabling ABC Framework on existing Angular project.
+
+If you have an Angular project already, please follow the steps below.
+
+
+### Intitialize
+
+````
+$ abc init
+$ cordova platform add browser
+````
+
+### Add default routes
+
+````
+const appRoutes: Routes = [
+  { path: '', component: HomePage, pathMatch: 'full' },
+  { path: '**', component: HomePage }
+];
+````
+
+
+### Test run
+
+````
+$ abc run browser
+````
+
+### Access "http://localhost:8000/"
+
+See if it does live-reload
+
+
+### Attach error handler
+
+* Download https://raw.githubusercontent.com/thruthesky/default/master/src/app/app.error-handler.ts and save it into angular project under src/app folder.
+
+* Add the following code to app.module.ts
+
+````
+import { ErrorHandler } from '@angular/core';
+// global custom error handler. need help here.
+import { CustomErrorHandler } from './app.error-handler';
+@NgModule({
+  providers: [
+    { provide: ErrorHandler, useClass: CustomErrorHandler }
+  ]
+})
+````
+
+* And test if error message is shown on the page.
+
+Add the follow code on template to test if error is shown on the page.
+
+````
+{{ a.b.c }}
+````
+
+
+## To do cordova plugin things
+
+Install plugin
+
+````
+$ cordova plugin add cordova-plugin-device
+````
+
+
+Add the follow code on top of component class
+
+````
+declare var device;
+````
+
+Add the following code on the constructor
+````
+document.addEventListener('deviceready', () => this.onDeviceReady(), false);
+````
+
+Add the following code on the component
+````
+  onDeviceReady() {
+    console.log("Cordova is ready.");
+    console.log(device.cordova);
+  }
+`````

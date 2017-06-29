@@ -17,3 +17,14 @@ $ mkdir www
 ````
 
 And try agian.
+
+
+
+## Error: Uncaught (in promise): Error: Cannot match any routes. URL Segment: 'index.html'
+
+If you see this error, add the following code on route.
+
+````
+  { path: '', component: HomePage, pathMatch: 'full' },
+  { path: '**', component: HomePage }
+````
