@@ -43,6 +43,17 @@ $ abc run ios
 
 
 
+### For other emulator/devices, you can add '--address' option
+
+
+For instance, to run it in GenyMotion, simply put the ip address of the gateway(desktop) ip address.
+To find out desktop ip address, `$ adb shell` and then `$ ip addr`
+````
+$ abc run android --address=192.168.56.1
+````
+
+
+
 
 ## Desktop Server Connection
 
@@ -126,7 +137,7 @@ $ cordova plugin add cordova-plugin-device
 Add the follow code on top of component class
 
 ````
-declare var device;
+import { } from 'cordova-plugin-device';
 ````
 
 Add the following code on the constructor
@@ -139,5 +150,7 @@ Add the following code on the component
   onDeviceReady() {
     console.log("Cordova is ready.");
     console.log(device.cordova);
+    console.log(device.version);
+    console.log(device.model);
   }
 `````

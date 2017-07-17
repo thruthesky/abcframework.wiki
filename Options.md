@@ -9,9 +9,9 @@
 * `run` runs Angular app into Cordova device.
 
 * `init` initialize Cordova environment in Angular project.
-What it does is to create files and folders that are needed by Cordova.
+What it does is to copy `config.xml` form abcframework and create `www` folder.
 If you create Angular project with `abc new`, abc will create all the files and folder that are needed to run Corodva.
-But if you just have an Angular project without creating with `abc new`, you can use `abc init` or `abc reset` and try to run your Angular app into Cordova by `abc run`.
+But if you just have an Angular project already, you can use `abc init` or `abc reset` and try to run your Angular app into Cordova by `abc run`.
 
 * `reset` resets Corodova environment on an Angular project.
 Use this command when you fail to run `abc run`.
@@ -98,21 +98,31 @@ Default template is "thruthesky/default-template".
 
 ## Examples of Usage
 
+
+For Android)
 ````
 $ abc run android --address=10.0.2.2:3000 -d
 ````
 From the view of android device, you need to connect to 10.0.2.2:3000 to get to the local desktop server. -d is for debug message.
 
-
+For Browser)
 ````
 $ abc run browser --address=localhost:3000
 ````
 From the view of browser, you need to connect to localhost:3000 to get to the local desktop server.
 
+For iOS)
 ````
 $ abc run ios --address=localhost:3000
 ````
 From the view of iOS emulator, you need to connect to localhost:3000 to get to the local desktop server.
+
+
+For GenyMotion)
+````
+$ abc run android --address=192.168.56.1
+````
+
 
 
 * Before you do `abc run android ...`, you need to run Android emulator or connect a Android device.

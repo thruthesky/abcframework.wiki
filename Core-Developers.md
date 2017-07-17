@@ -2,7 +2,8 @@
 
 Anyone who you want to edit core code of abc cli, please don't hesitate and please report if there is any improvement.
 
-## Setting up for testing abc cli.
+## Development Environment
+
 
 ### Installation
 
@@ -18,20 +19,28 @@ Or, you can fork into your account and clone it from your account.
 
 
 
-### Working and Test with ABC
+### Work and test locally with soft linke ( or npm link )
 
 To work and test with abc framework, simply remove globally installed abcframework and link abcframework/bin/abc.js to /usr/local/bin/abc or any place of your environmental path.
 
+* You may do `npm link` instead of `*nix soft link`.
+
+Link)
 ````
 $ sudo npm uninstall -g abcframework
 $ sudo ln -s /Users/thruthesky/node/abcframework/bin/abc.js /usr/local/bin/abc
+````
+
+Start a project after link)
+````
 $ abc new project-name
 $ cd project-anme
 $ ng serve
 ````
 
-You can edit abc.js and index.js under "abcframework/bin/" folder and test it.
 
+
+You can edit abc.js and index.js under "abcframework/bin/" folder and test it.
 
 
 ### Test without downloading/installing npm_modules
