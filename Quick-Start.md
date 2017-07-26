@@ -137,7 +137,7 @@ $ cordova plugin add cordova-plugin-device
 Add the follow code on top of component class
 
 ````
-import { } from 'cordova-plugin-device';
+declare let device;
 ````
 
 Add the following code on the constructor
