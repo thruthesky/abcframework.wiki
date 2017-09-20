@@ -106,14 +106,15 @@ Default template is "thruthesky/default-template".
 ## Examples of Usage
 
 
-For Android AVD Emulator)
+### For Android AVD Emulator)
 
 ````
 $ abc run android --address=10.0.2.2:3000 -d
 ````
 From the view of android device, you need to connect to 10.0.2.2:3000 to get to the local desktop server. -d is for debug message.
 
-For real Android device with wifi)
+### For real Android device with wifi)
+
 If you are testing the app on real device, then you have to know your network.
 For instance,
 My netowrk ueses '192.168.0.x' and My computer has 192.168.0.22. And the device uses same network.
@@ -134,20 +135,23 @@ Example of CSP)
 
 
 
-For Browser)
+### For Browser)
 ````
 $ abc run browser --address=localhost:3000
 ````
 From the view of browser, you need to connect to localhost:3000 to get to the local desktop server.
 
-For iOS)
+
+### For iOS)
+
 ````
 $ abc run ios --address=localhost:3000
 ````
 From the view of iOS emulator, you need to connect to localhost:3000 to get to the local desktop server.
 
 
-For GenyMotion)
+### For GenyMotion)
+
 ````
 $ abc run android --address=192.168.56.1
 ````
