@@ -24,3 +24,7 @@ I tested with
 and all were successful.
 
 So, please avoid using API level 23 until it will be solved.
+
+## Not supporting lazy load.
+
+Lazy load loads *.chunk.js files. but abc does not handle this yet.

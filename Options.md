@@ -83,6 +83,15 @@ $ abc init --force
 ````
 
 
+* `-e, --environment` to choose an environment file to use.
+
+You can add `-e` option to tell abc which environment file you want to use.
+
+````
+$ abc run android --debug --environment=prod
+````
+
+
 * `-t, --template` downloads template.
 
 See [Available Templates](https://github.com/thruthesky/abcframework/wiki/Templates).
@@ -94,16 +103,36 @@ Default template is "thruthesky/default-template".
 
 
 
-
-
 ## Examples of Usage
 
 
-For Android)
+For Android AVD Emulator)
+
 ````
 $ abc run android --address=10.0.2.2:3000 -d
 ````
 From the view of android device, you need to connect to 10.0.2.2:3000 to get to the local desktop server. -d is for debug message.
+
+For real Android device with wifi)
+If you are testing the app on real device, then you have to know your network.
+For instance,
+My netowrk ueses '192.168.0.x' and My computer has 192.168.0.22. And the device uses same network.
+Then, I need to run like below.
+````
+$ abc run android --address=192.168.0.22
+````
+
+* Be sure you have whitelist plugin and set CSP properly.
+
+Example of CSP)
+````
+<meta http-equiv="Content-Security-Policy" content="default-src * data: gap: cdvfile: https://ssl.gstatic.com 'unsafe-eval'; style-src * 'unsafe-inline'; script-src * 'unsafe-inline' 'unsafe-eval'; media-src *">
+````
+
+* If you get error like ERR_ADDRESS_UNREACHABLE or NAME_NOT_RESOLVED, then check the internet connectivity and if the app really can connect to developer's computer.
+
+
+
 
 For Browser)
 ````
